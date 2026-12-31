@@ -129,13 +129,6 @@ tr{transition:background .2s}table tr:not(:first-child):hover{background:#fff3c4
 <section class="s ">
 <h2>تطبيق واحد لكل اللي تحتاجه سيارتك</h2><div class="strips" style="grid-template-columns:repeat(5,1fr);bottom:230px"><div><img src="a/use-s_garage.jpg" alt=""><div class="t" style="bottom:30px"><h3>كراجات</h3></div></div><div><img src="a/use-s_parts.jpg" alt=""><div class="t" style="bottom:30px"><h3>قطع غيار</h3></div></div><div><img src="a/use-s_home.jpg" alt=""><div class="t" style="bottom:30px"><h3>خدمة بالبيت</h3></div></div><div><img src="a/use-s_wash.jpg" alt=""><div class="t" style="bottom:30px"><h3>غسيل</h3></div></div><div><img src="a/use-s_tow.jpg" alt=""><div class="t" style="bottom:30px"><h3>سند: طوارئ الطريق</h3></div></div></div><p class="ab" style="right:100px;bottom:76px;font-size:44px;font-family:Alex;font-weight:600">سؤالي لكم: شنو يربحكم أكثر، عمولة الشركاء ولا الاشتراك؟</p>
 </section>
-<section class="s lt">
-<h2>عرضكم قوي، بس وايد ناس ما تدري عنه</h2>
-<div class="th" style="right:0;width:640px;background:var(--ink);color:#fff"><h3>قوتكم</h3><p>سعر واضح: <bdi>19.900</bdi> د.ك بالسنة</p><p>سحب بلا حدود*</p><p>باقة لين 4 سيارات</p><p>كفالة 60 يوم على التصليح</p></div>
-<div class="th" style="right:640px;width:640px;background:var(--pale)"><h3>يحتاج شغل</h3><p>الرسالة عامة، تكلم الكل</p><p>أغلب الريلز الأخيرة نص وجرافيك</p><p>التقييمات قليلة</p><p>صعب يلقونكم بقوقل بدون اسمكم</p></div>
-<div class="th" style="right:1280px;width:640px;background:var(--yel)"><h3>فرصتكم</h3><p>نكلم الناس وسيارتهم شغّالة</p><p>الإنقاذ الحقيقي: عندكم منه شوي، نبيه كل أسبوع</p><p>العائلة: واحد يدفع، والكل مرتاح</p></div>
-<div class="fn" style="color:#b9c8d6;max-width:520px">*للسيارات لين 10 سنوات، مرة باليوم</div>
-</section>
 <section class="s ">
 <div class="ab" style="right:0;top:0;width:1250px;height:1080px;overflow:hidden"><img class="bg" style="" src="a/use-before.jpg" alt=""><div class="sh" style="background:linear-gradient(180deg,rgba(0,18,35,.8),rgba(0,18,35,.05) 45%,rgba(0,18,35,.92) 80%)"></div></div>
 <div class="ab" style="left:0;top:0;width:662px;height:1080px;overflow:hidden"><img class="bg" style="object-position:75% 50%;top:190px;height:760px" src="a/use-after.jpg" alt=""><div class="sh" style="background:linear-gradient(180deg,rgb(0,18,35) 18%,rgba(0,18,35,.1) 42%,rgb(0,18,35) 76%)"></div></div>
@@ -226,7 +219,7 @@ tr{transition:background .2s}table tr:not(:first-child):hover{background:#fff3c4
 
 </script>
 <script>
-const TH=['a/th-01.jpg','a/th-02.jpg','a/th-03.jpg','a/th-04.jpg','a/th-05.jpg','a/th-06.jpg','a/th-07.jpg','a/th-08.jpg','a/th-09.jpg','a/th-10.jpg','a/th-11.jpg','a/th-12.jpg','a/th-13.jpg','a/th-14.jpg','a/th-15.jpg','a/th-16.jpg','a/th-17.jpg','a/th-18.jpg','a/th-19.jpg','a/th-20.jpg','a/th-21.jpg','a/th-22.jpg','a/th-23.jpg','a/th-24.jpg'];
+const TH=['a/th-01.jpg','a/th-02.jpg','a/th-03.jpg','a/th-04.jpg','a/th-05.jpg','a/th-06.jpg','a/th-07.jpg','a/th-08.jpg','a/th-09.jpg','a/th-10.jpg','a/th-11.jpg','a/th-12.jpg','a/th-13.jpg','a/th-14.jpg','a/th-15.jpg','a/th-16.jpg','a/th-17.jpg','a/th-18.jpg','a/th-19.jpg','a/th-20.jpg','a/th-21.jpg','a/th-22.jpg','a/th-23.jpg'];
 const VID={'coffee':'v/coffee.mp4','dream':'v/dream.mp4','launch':'v/launch.mp4','r1':'v/r1.mp4','r10':'v/r10.mp4','r13':'v/r13.mp4','r14':'v/r14.mp4','r18':'v/r18.mp4','r2':'v/r2.mp4','r5':'v/r5.mp4','r8':'v/r8.mp4'};
 const S=[...document.querySelectorAll('.s')],st=document.getElementById('stage');let i=0;
 S.forEach((s,n)=>{if(n)s.insertAdjacentHTML('beforeend',`<div class="pg">${n+1}</div>`)});
@@ -292,8 +285,8 @@ month(s,t){title(t,s,.05);const W=$$(s,'.wk'),b=$$(s,'div.ab').find(e=>e.parentN
 close(s,t){drift(s.querySelector('.bg'));title(t,s,.1);const [b,y]=$$(s,'.big');keep(b);b.innerHTML=b.innerHTML.split(/<br\s*\/?>/).map(l=>`<div>${l}</div>`).join('');t.from([...b.children],{x:240,opacity:0,duration:.65,ease:'power4.out',stagger:.45},.6).from($$(s,'p.ab'),{y:40,opacity:0,duration:.6},2.1).from(words(y),{yPercent:125,rotate:5,duration:.9,ease:'power4.out',stagger:.1},2.6)},
 table(s,t){title(t,s,0);t.from($$(s,'tr'),{x:120,opacity:0,duration:.5,ease:'power3.out',stagger:.07},.2).from($$(s,'.fn'),{opacity:0,duration:.4},.9)}
 };
-const NAMES=['cover','me','services','swot','before','proof','people','voices','offer','funnel','tree','table','hooks','world','ideas','fire','path','leaks','ads','month','close','table','table','table'];
-const KIND=['depth','car','depth','cube','car','depth','cube','car','car','depth','cube','depth','car','cube','depth','car','car','cube','depth','car','depth','cube','depth','cube'];
+const NAMES=['cover','me','services','before','proof','people','voices','offer','funnel','tree','table','hooks','world','ideas','fire','path','leaks','ads','month','close','table','table','table'];
+const KIND=['depth','car','depth','car','depth','cube','car','car','depth','cube','depth','car','cube','depth','car','car','cube','depth','car','depth','cube','depth','cube'];
 
 function leave(){if(CTX){CTX.revert();CTX=null}TL=null;CLEAN.splice(0).reverse().forEach(f=>f())}
 function enter(k,play){if(STATIC)return;const s=S[k];try{CTX=gsap.context(()=>{},s);CTX.add(()=>{TL=gsap.timeline({paused:true});M[NAMES[k]](s,TL)});if(play===1)TL.play(0);else if(!play)TL.progress(1);else TL.time(0)}catch(e){console.error('motion',k+1,e);window.MERR=(window.MERR||[]).concat(k+1+': '+e.message);leave()}}
